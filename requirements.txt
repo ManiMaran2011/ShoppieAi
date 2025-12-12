@@ -1,0 +1,13 @@
+streamlit==1.40.1
+chromadb==0.5.11
+PyPika==0.48.9
+openai>=1.55.3
+pandas==2.2.2
+numpy==1.26.4
+tqdm==4.66.5
+
+# ---- Required for LangChain integration ----
+langchain>=0.3.7
+langchain-openai>=0.2.5
+langchain-community>=0.3.5
+
